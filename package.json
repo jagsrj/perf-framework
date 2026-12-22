@@ -14,7 +14,7 @@
     "migrate": "node cli/migrate.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "commander": "^9.5.0",
     "csv-parse": "^7.0.3",
     "express": "^4.21.2",
@@ -36,7 +36,7 @@
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "eslint": "^9.39.5",
-    "globals": "^17.14.0",
-    "prettier": "^3.9.10"
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3"
   }
 }
