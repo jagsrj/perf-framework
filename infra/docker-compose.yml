@@ -27,7 +27,7 @@ services:
       retries: 20
 
   grafana:
-    image: grafana/grafana@sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572
+    image: grafana/grafana@sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7
     volumes:
       - grafana_data_v2:/var/lib/grafana
       - ./grafana/provisioning:/etc/grafana/provisioning
